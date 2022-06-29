@@ -2,7 +2,7 @@
 
 ## Literature Review
 
-First Deliverable: The literature review can be found at [submit/4345784 on ArXiV](https://arxiv.org/submit/4345784/view)
+First Deliverable: The literature review can be found at [https://arxiv.org/abs/2206.13350](https://arxiv.org/abs/2206.13350)
 
 ## Requirements
 
